@@ -1,0 +1,71 @@
+﻿ID,Full Name,Age,Signup Date,Country,Email,Price,Quantity,Total,Has_Consented,GPS,Category,Notes,Amount_Text
+1,Óscar,,01/28/2023,Maroc,kenza.chaoui@domain.ma,"$2,487.00",0.0,,Y,"35.197N, 5.108W",  a  ,​zero width space,"183,03 MAD"
+2,OUSSAMA,twenty,2024-08-21,usa,nabil@.com,N/A,10.0,9999,yes,"35.210N, 5.254W",  a  ,,832.37 MAD
+3,  sara,twenty,2023/13/17,Spain,hafsa@ex ample.com,"$1,545.01",,,no,"35.300N, 5.749W",b,​zero width space,MAD 351 34
+4,  rania,twenty,2024-02-19,maroc,hafsa@ex ample.com,N/A,3.0,,Y,"35.459N, 5.478W",B,,—
+5,  Aïcha,71,"January 13, 2023",España,kenza.chaoui@domain.ma,"2,290.61",5.0,,Oui,"35.385,-5.144",B,emoji 😊,NaN
+6,nora,unknown,"November 09, 2024",,  sara @ gmail.com,8.10,5.0,,True,"35.596N, 5.586W",B,à revoir,"763,58 MAD"
+7,nora,41,2024/13/12,,  sara @ gmail.com,"373,98",1.0,,Oui,"35.860,-5.312",C,"multi
+line",304.50 MAD
+8,hafsa  ,twenty,26/02/2023,Maroc,osama@SITE.MA ,€760.22,0.0,,False,"35.847N, 5.206W",b,à revoir,MAD 558 30
+9,OUSSAMA,,12/04/2023,,rania@example.com,N/A,5.0,N/A,Y,"35.845,-5.231",a,emoji 😊,—
+10,Óscar,999,2024/13/11,FRANCE,USER@example.COM,"1.973,59 €",5.0,"1.973,59 €",Non,"35.568,-5.340",Cat-A,"contains, comma",NaN
+11,Kenza,unknown,07/06/2024,Morocco,nabil@.com,"1 246,46",0.0,,Oui,"35.405N, 5.375W",A,"multi
+line","630,86 MAD"
+12,  sara,73,09/13/2023,FRANCE,rania@example.com,"$2,239.82",-1.0,,no,"35.470N, 5.475W",A,à revoir,193.70 MAD
+13,Óscar,unknown,2023-01-19,FRANCE,USER@example.COM,"2 328,08",-1.0,,Oui,"35.490,-5.687",A,"multi
+line",MAD 201 28
+14,  aliA  ,,2023/15/1,  Maroc  ,nabil@.com,"$2,142.79",2.0,9999,yes,"35.286,-5.327",  a  ,"multi
+line",—
+15,  maría  ,999,2024/14/11,,USER@example.COM,"€1,704.83",1.0,,0,"35.637N, 5.165W",b,✅ validé,NaN
+16,Óscar,unknown,24/05/2023,Spain,mohamed@@mail.com,"928,88",5.0,,True,"35.447,-5.267",b,à revoir,"424,46 MAD"
+17,Mohamed,unknown,2024-06-13,,osama@SITE.MA ,€148.49,,,no,"35.388,-5.945",,✅ validé,585.09 MAD
+18,Kenza,999,2023-10-19,  Maroc  ,hafsa@ex ample.com,"€1,891.81",3.0,,Oui,"35.573,-5.445",A,à revoir,MAD 840 93
+19,  maría  ,999,17/07/2024,maroc,,$852.35,1.0,,Y,"35.999N, 5.400W",Cat-A,,—
+20,youssef,unknown,14/10/2023,España,,"$2,182.17",-1.0,,Non,"35.994,-5.503",Cat_B,,NaN
+21,,unknown,2024-05-02,España,mohamed@@mail.com,"683,94",1.0,,0,"35.382,-5.428",  a  ,,"154,61 MAD"
+22,OUSSAMA,unknown,"July 04, 2023",maroc,osama@SITE.MA ,"1,252.96",10.0,9999,Oui,"35.608,-5.669",CAT A,​zero width space,918.74 MAD
+23,Nabil,75,29/11/2024,Maroc,  sara @ gmail.com,"196,82",1.0,"196,82",True,"35.711,-5.694",  a  ,"contains, comma",MAD 771 28
+24,Mohamed,unknown,"July 10, 2024",Spain,  sara @ gmail.com,"593,41",2.0,,N,"35.642N, 5.380W",,✅ validé,—
+25,Amal,,09/25/2024,,mohamed@@mail.com,"1 282,89",-1.0,,yes,"35.994N, 5.161W",  a  ,"multi
+line",NaN
+26,Kenza,,09/18/2024,Morocco,nabil@.com,260.62,3.0,,0,"35.011N, 5.295W",Cat_B,"multi
+line","11,17 MAD"
+27,Amal,999,13/06/2023,maroc,kenza.chaoui@domain.ma,"€2,149.38",,,0,"35.485,-5.570",Cat_B,,21.49 MAD
+28,Zineb,twenty,"June 18, 2024",Morocco,nabil@.com,"1,957.37",-1.0,,1,"35.371N, 5.157W",C,emoji 😊,MAD 72 86
+29,  karim  ,unknown,12/06/2023,maroc,nabil@.com,"210,24 €",10.0,,Y,"35.318,-5.621",B,à revoir,—
+30,  ,999,2023/14/26,FRANCE,USER@example.COM,N/A,5.0,,False,"35.270N, 5.514W",A,emoji 😊,NaN
+31,Óscar,999,2024/15/11,Spain,osama@SITE.MA ,"2.380,89",10.0,"2.380,89",yes,"35.446N, 5.083W",Cat-A,emoji 😊,"993,45 MAD"
+32,Kenza,,05/11/2024,,USER@example.COM,"679,80",1.0,,Non,"35.829,-5.674",,à revoir,499.26 MAD
+33,  sara,999,"September 02, 2023",España,osama@SITE.MA ,144.82,5.0,calc,Non,"35.513,-5.216",  a  ,à revoir,MAD 227 48
+34,Yassine,unknown,"May 13, 2023",,rania@example.com,N/A,,,Oui,"35.511N, 5.585W",b,"contains, comma",—
+35,OUSSAMA,29,"September 10, 2024",Maroc,kenza.chaoui@domain.ma,N/A,1.0,,0,"35.348N, 5.477W",C,✅ validé,NaN
+36,nora,59,2023/15/21,maroc,mohamed@@mail.com,N/A,,,Oui,"35.694,-5.938",Cat-A,,"128,98 MAD"
+37,  maría  ,75,05/24/2024,España,USER@example.COM,"161,07 €",1.0,,Oui,"35.827N, 5.755W",Cat-A,ok,843.06 MAD
+38,Mohamed,unknown,07/07/2024,,kenza.chaoui@domain.ma,N/A,1.0,,0,"35.186N, 5.774W",C, espace insécable ,MAD 638 56
+39,Kenza,twenty,01/17/2023,  Maroc  ,mohamed@@mail.com,"1.665,65",2.0,,0,"35.599N, 5.822W",Cat_B,,—
+40,  ,999,2024/13/12,maroc,USER@example.COM,"2 351,01",,,Oui,"35.367,-5.222",A,,NaN
+41,Amal,13,06/20/2023,,rania@example.com,$381.07,2.0,,0,"35.478N, 5.687W",C,,"166,45 MAD"
+42,Yassine,999,"February 08, 2024",maroc,fatima.mail.com,"1.367,57 €",10.0,,Non,"35.844,-5.753",Cat_B,à revoir,369.56 MAD
+43,Óscar,999,04/27/2023,,,"348,62",3.0,,False,"35.639,-5.499",b,​zero width space,MAD 548 84
+44,Zineb,999,2023-11-22,,nabil@.com,"2 401,39",3.0,"2 401,39",N,"35.566,-5.350",A,​zero width space,—
+45,OUSSAMA,33,17/09/2023,usa,rania@example.com,N/A,0.0,,True,"35.417N, 5.705W",Cat-A,,NaN
+46,Kenza,unknown,"March 01, 2024",,  sara @ gmail.com,"617,57 €",5.0,calc,N,"35.552,-5.129",CAT A, espace insécable ,"778,48 MAD"
+47,Yassine,91,"July 20, 2023",Spain,fatima.mail.com,"€1,006.78",2.0,calc,yes,"35.932N, 5.478W",CAT A,à revoir,519.67 MAD
+48,hafsa  ,unknown,2024-04-10,,kenza.chaoui@domain.ma,"1,630.45",3.0,"1,630.45",Non,"35.884N, 5.449W",Cat-A,"contains, comma",MAD 49 83
+49,Fátima,53,08/04/2023,Morocco,,"1.071,58",-1.0,,N,"35.630N, 5.396W",B,​zero width space,—
+50,Yassine,28,22/12/2023,maroc,,"841,58",2.0,,yes,"35.278,-5.870",b,​zero width space,NaN
+51,,unknown,20/09/2024,Maroc,mohamed@@mail.com,"1 496,36",-1.0,,False,"35.283,-5.706",B,✅ validé,"624,60 MAD"
+52,Nabil,unknown,28/03/2024,,  sara @ gmail.com,"1.017,60",0.0,,Non,"35.662N, 5.953W",Cat-A,​zero width space,939.43 MAD
+53,Amal,999,2023/13/25,FRANCE,fatima.mail.com,756.10,0.0,calc,yes,"35.551N, 5.334W",C,​zero width space,MAD 929 40
+54,OUSSAMA,unknown,2023/15/20,España,  sara @ gmail.com,"776,75",10.0,calc,yes,"35.841,-5.509",,✅ validé,—
+50,Nabil,95,24/03/2024,maroc,  sara @ gmail.com,N/A,2.0,,Oui,"35.430N, 5.273W",  a  ,"contains, comma",NaN
+51,  ,,05/26/2023,  Maroc  ,hafsa@ex ample.com,"$1,479.48",0.0,,Oui,"35.242,-5.882",A,"contains, comma","75,73 MAD"
+52,youssef,twenty,2024/13/10,,USER@example.COM,"1.156,64 €",2.0,,True,"35.137N, 5.911W",b,ok,738.98 MAD
+53,Amal,unknown,"July 06, 2024",Maroc,nabil@.com,"1.480,85 €",3.0,,Y,"35.627,-5.854",a,,MAD 501 87
+54,  Aïcha,unknown,2023-02-12,usa,mohamed@@mail.com,"1 489,18",,,N,"35.724,-5.947",B,"contains, comma",—
+55,Amal,999,2023-01-10,  Maroc  ,  sara @ gmail.com,"1,708.83",0.0,,Non,"35.812,-5.119",A,emoji 😊,NaN
+11,Kenza,unknown,07/06/2024,Morocco,nabil@.com,"1 246,46",0.0,,Oui,"35.405N, 5.375W",A,"multi
+line","301,64 MAD"
+26,Kenza,,09/18/2024,Morocco,nabil@.com,260.62,3.0,,0,"35.011N, 5.295W",Cat_B,"multi
+line",815.16 MAD
